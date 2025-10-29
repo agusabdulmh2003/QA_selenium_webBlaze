@@ -1,0 +1,63 @@
+TEST PLAN – Selenium Automation for DemoBlaze
+1. Project Overview
+
+Tujuan dari pengujian ini adalah untuk memastikan seluruh alur fungsionalitas utama pada website DemoBlaze
+ berjalan dengan baik.
+Pengujian dilakukan secara otomatis menggunakan Selenium WebDriver (Edge) dan meliputi seluruh fitur penting:
+
+Sign Up
+
+Login / Logout
+
+Navigasi Produk
+
+Add to Cart / Delete
+
+Place Order
+
+Validasi elemen halaman
+
+2. Tools dan Teknologi
+Komponen	Deskripsi
+Bahasa Pemrograman	Python 3.12+
+Framework	Selenium WebDriver
+Browser	Microsoft Edge
+Driver	msedgedriver.exe
+Library Tambahan	selenium, time, random, os
+Output Pengujian	Console Log + Screenshot Otomatis
+3. Lingkungan Pengujian
+Item	Detail
+Sistem Operasi	Windows 10/11
+Browser	Microsoft Edge (Versi Terbaru)
+Resolusi	Full Screen
+URL Target	https://www.demoblaze.com/
+
+Lokasi Screenshot	/screenshots/ (dibuat otomatis oleh script)
+4. Scope Pengujian
+
+Pengujian ini mencakup:
+ Fitur fungsionalitas dasar (CRUD cart, autentikasi, navigasi).
+ Validasi elemen dan pesan alert.
+ Penanganan error dan alert otomatis.
+ Uji positif dan negatif (valid/invalid credential).
+
+
+5. Strategi Pengujian
+
+Tipe Pengujian: Functional Testing
+
+Pendekatan: Automated UI Testing
+
+Level Pengujian: System Testing
+
+Metode: Black Box Testing
+
+Eksekusi: Sequential via Python Script
+
+6. Kriteria Keberhasilan
+No	Kriteria	Status
+1	Semua elemen penting dapat diakses	✅
+2	Tidak terjadi error/exception selama eksekusi	✅
+3	Screenshot tersimpan pada setiap test case	✅
+4	Semua alert tertangani otomatis	✅
+
